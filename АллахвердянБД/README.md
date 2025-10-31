@@ -11,3 +11,4 @@
 ## Запуск:
 ```bash
 python main.pyы
+Эрнест
